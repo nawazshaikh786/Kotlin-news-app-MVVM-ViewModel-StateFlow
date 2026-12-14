@@ -1,4 +1,4 @@
-package com.ownnewsapp.ui
+package com.ownnewsapp.ui.adapter
 
 import android.view.LayoutInflater
 import android.view.View

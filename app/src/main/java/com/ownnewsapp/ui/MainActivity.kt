@@ -1,4 +1,4 @@
-package com.ownnewsapp
+package com.ownnewsapp.ui
 
 import android.os.Bundle
 import android.util.Log
@@ -9,10 +9,10 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.ownnewsapp.R
 import com.ownnewsapp.data.network.Retrofitclient
-import com.ownnewsapp.ui.NewsAdapter
+import com.ownnewsapp.ui.adapter.NewsAdapter
 import kotlinx.coroutines.launch
-import java.io.IOException
 
 class MainActivity : AppCompatActivity() {
     private lateinit var NewsAdapter: NewsAdapter

@@ -12,7 +12,7 @@ interface NewsApi {
         @Query("page")
         pageNumber: Int = 1,
         @Query("apiKey")
-        apiKey: String = "API_KEY"
+        apiKey: String = "8da353a02acb4880b59e5ae49c10088a"
     ): NewsResponse
 
 
