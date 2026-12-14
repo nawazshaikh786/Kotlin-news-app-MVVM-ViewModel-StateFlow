@@ -10,7 +10,9 @@ import com.bumptech.glide.Glide
 import com.ownnewsapp.R
 import com.ownnewsapp.data.model.Article
 
-class NewsAdapter(private val article: List<Article> ): RecyclerView.Adapter<NewsAdapter.NewsViewholder>() {
+class NewsAdapter: RecyclerView.Adapter<NewsAdapter.NewsViewholder>() {
+
+    private val article = mutableListOf<Article>()
     override fun onCreateViewHolder(
         parent: ViewGroup,
         viewType: Int
@@ -35,6 +37,11 @@ class NewsAdapter(private val article: List<Article> ): RecyclerView.Adapter<New
 
     override fun getItemCount(): Int {
         return article.size
+    }
+    fun UpdateArticles(newsArticle: List<Article>){
+        article.clear()
+        article.addAll(newsArticle)
+        notifyDataSetChanged()
     }
 
     class NewsViewholder(itemView: View): RecyclerView.ViewHolder(itemView) {

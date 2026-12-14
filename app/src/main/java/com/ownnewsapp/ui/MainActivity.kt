@@ -28,6 +28,8 @@ class MainActivity : AppCompatActivity() {
         }
         rvNews = findViewById(R.id.recyclerview)
         rvNews.layoutManager = LinearLayoutManager(this)
+        NewsAdapter = NewsAdapter()
+        rvNews.adapter = NewsAdapter
         FetchNews()
 
     }
@@ -44,9 +46,8 @@ class MainActivity : AppCompatActivity() {
                     Log.d("Article",article.title)
 
                 }*/
-                NewsAdapter = NewsAdapter(response.articles)
-                rvNews.adapter = NewsAdapter
 
+                NewsAdapter.UpdateArticles(response.articles)
             }catch (e: Exception){
                 Log.d("error",e.message.toString())
             }
