@@ -1,4 +1,4 @@
-Kotlin News App
+Kotlin News App- MVVM + ViewModel + StateFlow
 
 A news application built with Kotlin for Android that fetches and displays the latest headlines using the NewsAPI.
 
